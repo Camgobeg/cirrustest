@@ -1,5 +1,5 @@
 container:
-  image: ubuntu:latest # Android build araçları yüklü bir imaj da seçebilirsin
+  image: ubuntu:22.04 # Android build araçları yüklü bir imaj da seçebilirsin
 
 tmate_ssh_task:
   timeout_in: 120m # Ücretsiz planda 2 saat limitin var
